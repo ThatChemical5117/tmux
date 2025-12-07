@@ -1,0 +1,6 @@
+[submodule "plugins/catppuccin"]
+	path = plugins/catppuccin
+	url = https://github.com/catppuccin/tmux.git
+[submodule "plugins/tmuxifier"]
+	path = plugins/tmuxifier
+	url = https://github.com/jimeh/tmuxifier.git
